@@ -2,18 +2,15 @@
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-
 }
 
-.inter{
-  font-family: "Inter", sans-serif;
-  font-optical-sizing: auto;
-  font-weight: <weight>;
-  font-style: normal;
+.inter {
+    font-family: "Inter", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
 }
-#head, #note{
-    margin-bottom: 100px;
-}
+
 .container {
     max-width: 1440px;
     width: 90%;
@@ -42,7 +39,7 @@ nav .nav-links a {
 /* hero */
 
 .col {
-    color: #30B868;
+    color: #30b868;
 }
 
 #head {
@@ -63,17 +60,17 @@ nav .nav-links a {
     color: white;
 }
 
-.hero .mini-bar{
+.hero .mini-bar {
     display: flex;
     background-color: white;
-    color: #30B868;
+    color: #30b868;
     padding: 8px 12px 8px 15px;
     border-radius: 25px;
     justify-content: space-around;
     gap: 8px;
 }
 
-.hero h1{
+.hero h1 {
     font-size: 71px;
     font-weight: bold;
     line-height: 80px;
@@ -82,7 +79,7 @@ nav .nav-links a {
     text-align: center;
 }
 
-.hero .pera{
+.hero .pera {
     font-size: 18px;
     line-height: 2;
     max-width: 650px;
@@ -90,3 +87,121 @@ nav .nav-links a {
     margin-bottom: 32px;
 }
 
+#note {
+    background-color: #fbfbfb;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+
+.text-box {
+    text-align: center;
+}
+
+.text-box h2 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 16px;
+}
+
+.text-box p {
+    color: #627382;
+}
+
+.note-container .card {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 60px;
+}
+
+.note-container .card .box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    justify-content: center;
+    background-color: white;
+    height: 350px;
+    min-width: 320px;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.note-container .card .box img {
+    padding: 15px;
+    background-color: #30b868;
+    border-radius: 100px;
+    margin-bottom: 15px;
+}
+
+.note-container .card .box h4 {
+    font-size: 24px;
+    margin-bottom: 16px;
+}
+
+.note-container .card .box p {
+    line-height: 24px;
+    color: #627382;
+    max-width: 270px;
+    margin: 0 auto;
+}
+
+
+/* solution */
+
+#sol{
+    margin-top: 100px;
+    margin-bottom: 100px;
+}
+
+.sol-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.sol-container .sol-text{
+    display: flex;
+    flex-direction: column;
+    max-width: 600px;
+}
+
+.sol-text .sol-head{
+    color: #30b868;
+    font-weight: 400;
+    margin-bottom: 16px;
+}
+
+.sol-text h2{
+    font-size: 48px;
+    font-weight: bold;
+    margin: 0 0 16px 0;
+}
+
+.sol-text p{
+    color: #627382;
+    line-height: 22px;
+    margin-bottom: 30px;
+}
+
+.sol-text ul{
+    list-style: none;
+    padding: 0;
+    margin: 16px 0;
+}
+
+.sol-text ul li{
+    display:flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 20px;
+}
+
+.sol-container .sol-text ul li::before{
+    content: "";
+    background-image: url(media/CheckCircle.png);
+    width: 20px;
+    height: 20px;
+    background-size: contain; 
+    background-repeat: no-repeat;
+}
