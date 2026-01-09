@@ -1,0 +1,92 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+.inter{
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: <weight>;
+  font-style: normal;
+}
+#head, #note{
+    margin-bottom: 100px;
+}
+.container {
+    max-width: 1440px;
+    width: 90%;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80px;
+}
+
+nav .nav-links {
+    display: flex;
+    list-style: none;
+    gap: 50px;
+}
+
+nav .nav-links a {
+    text-decoration: none;
+    color: black;
+}
+
+/* hero */
+
+.col {
+    color: #30B868;
+}
+
+#head {
+    background-image: url(media/hero-bg.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 80vh;
+}
+
+#head .hero {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 80vh;
+    color: white;
+}
+
+.hero .mini-bar{
+    display: flex;
+    background-color: white;
+    color: #30B868;
+    padding: 8px 12px 8px 15px;
+    border-radius: 25px;
+    justify-content: space-around;
+    gap: 8px;
+}
+
+.hero h1{
+    font-size: 71px;
+    font-weight: bold;
+    line-height: 80px;
+    margin-top: 16px;
+    margin-bottom: 16px;
+    text-align: center;
+}
+
+.hero .pera{
+    font-size: 18px;
+    line-height: 2;
+    max-width: 650px;
+    text-align: center;
+    margin-bottom: 32px;
+}
+
